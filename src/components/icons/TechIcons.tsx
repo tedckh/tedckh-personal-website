@@ -31,8 +31,16 @@ import { IconSocketIO } from "./IconSocketIO";
 import { IconJest } from "./IconJest";
 import { IconMSSQL } from "./IconMSSQL";
 import { IconKnex } from "./IconKnex";
-import { IconTensorflow } from "./IconTensorflow";
 import { IconDotNetCore } from "./IconDotNetCore";
+import { IconVite } from "./IconVite";
+import { IconFlutter } from "./IconFlutter";
+import { IconLeaflet } from "./IconLeaflet";
+import { IconCSharp } from "./IconCSharp";
+import { IconRest } from "./IconRest";
+import { IconMqtt } from "./IconMqtt";
+import { IconNginx } from "./IconNginx";
+import { IconTurborepo } from "./IconTurborepo";
+import { IconLerna } from "./IconLerna";
 import { IconSelenium } from "./IconSelenium";
 import { IconPuppeteer } from "./IconPuppeteer";
 import { IconSharePoint } from "./IconSharePoint";
@@ -64,6 +72,10 @@ export const TechIcon = ({ iconKey }: { iconKey: string }) => {
       return <IconReact {...sharedProps} />;
     case "nextjs":
       return <IconNextjs {...sharedProps} />;
+    case "vite":
+      return <IconVite {...sharedProps} />;
+    case "flutter":
+      return <IconFlutter {...sharedProps} />;
     case "styled-component":
       return <IconStyledComponent {...sharedProps} />;
     case "framer-motion":
@@ -85,6 +97,8 @@ export const TechIcon = ({ iconKey }: { iconKey: string }) => {
       return <IconSignalR {...sharedProps} />;
     case "cesium-js":
       return <IconCesiumJS {...sharedProps} />;
+    case "leaflet":
+      return <IconLeaflet {...sharedProps} />;
     case "flv":
       return <IconFLV {...sharedProps} />;
     case "verdaccio":
@@ -95,8 +109,14 @@ export const TechIcon = ({ iconKey }: { iconKey: string }) => {
       return <IconNodeJS {...sharedProps} />;
     case "express":
       return <IconExpress {...sharedProps} />;
+    case "rest":
+      return <IconRest {...sharedProps} />;
     case "socket-io":
       return <IconSocketIO {...sharedProps} />;
+    case "csharp":
+      return <IconCSharp {...sharedProps} />;
+    case "mqtt":
+      return <IconMqtt {...sharedProps} />;
     case "jest":
       return <IconJest {...sharedProps} />;
     case "python":
@@ -109,8 +129,6 @@ export const TechIcon = ({ iconKey }: { iconKey: string }) => {
       return <IconPostgreSQL {...sharedProps} />;
     case "knex":
       return <IconKnex {...sharedProps} />;
-    case "tensorflow":
-      return <IconTensorflow {...sharedProps} />;
     case "dot-net-core":
       return <IconDotNetCore {...sharedProps} />;
     case "selenium":
@@ -119,6 +137,12 @@ export const TechIcon = ({ iconKey }: { iconKey: string }) => {
       return <IconPuppeteer {...sharedProps} />;
     case "docker":
       return <IconDocker {...sharedProps} />;
+    case "nginx":
+      return <IconNginx {...sharedProps} />;
+    case "turborepo":
+      return <IconTurborepo {...sharedProps} />;
+    case "lerna":
+      return <IconLerna {...sharedProps} />;
     case "sharepoint":
     case "spfx":
       return <IconSharePoint {...sharedProps} />;

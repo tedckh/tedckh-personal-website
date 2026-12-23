@@ -1,14 +1,14 @@
 {
   "title": "Ted Chiu Ka Ho | Senior Analyst Programmer",
-  "description": "Personal portfolio of Ted Chiu Ka Ho, a passionate developer.",
+  "description": "Personal portfolio of Ted Chiu Ka Ho, a Senior Analyst Programmer focused on web and mobile products.",
   "Metadata": {
     "title": "Ted Chiu Ka Ho | Senior Analyst Programmer",
-    "description": "Personal portfolio of Ted Chiu Ka Ho, a passionate developer."
+    "description": "Personal portfolio of Ted Chiu Ka Ho, a Senior Analyst Programmer focused on web and mobile products."
   },
   "Hero": {
     "name": "Ted Chiu Ka Ho",
     "title": "Senior Analyst Programmer",
-    "bio": "A passionate developer with 5 years of experience, dedicated to crafting scalable backend system and intuitive frontend experiences.",
+    "bio": "Web and mobile developer since 2020. Strongest on React and Next.js, with work across IoT platforms, real-time dashboards, and shared frontend libraries.",
     "button": "View My Work"
   },
   "Projects": {
@@ -16,28 +16,28 @@
     "showLess": "Show Less",
     "showMore": "Show More",
     "iot-watch-platform": {
-      "title": "Real-Time Iot Smart Watch Platform",
-      "description": "Engineered a scalable IoT platform on AWS to ingest and process real-time data from smart watches. Built to support the Smart Site Safety System (SSSS) framework, the architecture handles both TCP and MQTT protocols via event-driven pipelines and includes a unified REST API for remote device control."
+      "title": "Real-Time IoT Smart Watch Platform",
+      "description": "Own the smart-watch platform end-to-end under the SSSS framework. Built a serverless AWS pipeline that ingests MQTT and TCP telemetry, plus a Node.js REST API for remote monitoring and device control, serving web, desktop, and Flutter clients."
     },
     "smart-zone": {
       "title": "Smart Zone - Real-Time SSSS Dashboard",
-      "description": "Developed a real-time monitoring web application for Smart Site Safety System (SSSS) projects. The dashboard features complex charts and data visualizations using ECharts, receives live data via SignalR, and includes a complete alert lifecycle management system."
+      "description": "Built a live site-monitoring dashboard for SSSS projects, with map views, operations charts, weather, and a full alert lifecycle. Live data arrives over SignalR; charts use ECharts."
     },
     "hypath-website": {
       "title": "Official Corporate Website (Hypath)",
-      "description": "Developed the official corporate website, featuring company information, product showcases, and contact details. Built with a modern stack including Next.js, i18n, and framer-motion, the site is fully responsive and optimized for all device sizes."
+      "description": "Delivered the multilingual marketing site covering company information, products, and contact details. Built with Next.js, i18n, and Framer Motion; fully responsive and released via CI/CD."
     },
     "centralized-management-platform": {
       "title": "Centralized Management Platform (CMP)",
-      "description": "The primary frontend platform for the company's SSSS solution. This comprehensive dashboard monitors and manages a wide array of IoT devices, including gate sensors, smart watches, and confined space monitors. It also features a digital e-permit form system, real-time alert handling, and 3D BIM model visualization."
+      "description": "Primary frontend for the SSSS suite. Monitors gate sensors, smart watches, and confined-space devices, with digital e-permits, real-time alerts, IP camera streams, and 3D BIM on the map. Took BA/PM requirements through implementation and UAT."
     },
     "weather-metric-service": {
       "title": "Weather Metric Hub",
-      "description": "A .NET Core microservice that provides weather data for the SSSS platform. It periodically scrapes weather metrics and warnings from the Hong Kong Observatory using Selenium and caches the results with NCache for high performance."
+      "description": "A .NET Core microservice that supplies weather data for the SSSS platform. It collects metrics and warnings from the Hong Kong Observatory and caches the results with NCache."
     },
     "aai-js-registry": {
       "title": "AAI Javascript Registry & Component Library",
-      "description": "Architected and managed a private npm registry using Verdaccio to host custom JavaScript packages for internal applications. Utilized a Lerna monorepo to develop shared UI components, with Storybook for documentation and as a development playground."
+      "description": "Built and maintained a private npm registry with Verdaccio for internal JavaScript packages. The monorepo uses Yarn workspaces; Turborepo runs build and test, and Lerna handles versioning and publish. Shared UI components are documented in Storybook."
     },
     "aai-app-delivery-hub": {
       "title": "AAI App Delivery Hub",
@@ -57,7 +57,7 @@
     },
     "emaa-mobile-sdk": {
       "title": "EMAA Mobile Application SDK & Toolkit",
-      "description": "Architected and developed a comprehensive toolkit of custom React Native packages to standardize and accelerate mobile app development. The SDK included modules for: a camera with quality control, an i18n framework, native bridges for Intune MAM and MSAL (Azure AD) authentication, and helpers for push notifications and SharePoint Online access."
+      "description": "Built a shared React Native package set used across client apps, covering a camera with quality control, i18n, Intune MAM and MSAL bridges, push notifications, and SharePoint Online helpers."
     },
     "ocd-client-mobile-app": {
       "title": "OCD-Client Mobile App",
@@ -78,7 +78,7 @@
   },
   "About": {
     "title": "About Me",
-    "bioText1": "Hello! I'm Ted, a developer based in Hong Kong. My journey into programming began 5 years ago during the COVID-19 lockdowns. With a passion for learning new skills in my free time, I discovered freeCodeCamp and was immediately drawn to the clarity and simplicity of web development.",
+    "bioText1": "Hello! I'm Ted, a developer based in Hong Kong. My journey into programming began in 2020 during the COVID-19 lockdowns. With a passion for learning new skills in my free time, I discovered freeCodeCamp and was immediately drawn to the clarity and simplicity of web development.",
     "bioText2": "Throughout my career, I've found that my greatest satisfaction comes not just from solving a complex problem, but from breaking it down into clear, manageable tasks for a team. I believe in the power of good communication and enjoy sharing what I've learned by making complex topics simple for others.",
     "bioText3": "When I'm not at the keyboard, you can usually find me on the basketball court or enjoying the scenery on Hong Kong's hiking trails."
   },
